@@ -28,7 +28,7 @@ class person
     }
     void show()
     {
-        System.out.println(name + "is" + age + "years old.");
+        System.out.println(name + " is " + age + " years old. ");
     }
 }
 public class ConstructorOverloading {
